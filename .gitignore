@@ -1,0 +1,13 @@
+# Fisiere executabile generate la compilare
+*.exe
+*.o
+bin/
+obj/
+
+# Alte artefacte de compilare
+*.obj
+*.out
+
+# Date locale create la rulare
+studenti.dat
+studenti.dat.tmp
