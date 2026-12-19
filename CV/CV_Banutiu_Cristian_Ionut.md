@@ -24,6 +24,7 @@ Student pasionat de dezvoltarea software și algoritmică, cu interes pentru pro
 * **Limbaje de programare:** C, C++, Python, SQL, Kotlin
 * **Dezvoltare aplicații:** Android, Jetpack Compose
 * **Instrumente:** VS Code, Code::Blocks, Linux
+* **Version Control cu Git & GitHub** – inițializarea repository-urilor, commit-uri, lucrul pe ramuri și integrarea modificărilor prin merge
 * **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte, alocare dinamică a memoriei, fișiere binare
 
 ## Proiecte
