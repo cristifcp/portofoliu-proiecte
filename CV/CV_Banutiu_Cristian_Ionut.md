@@ -1,4 +1,4 @@
-# Banutiu Cristian Ionut
+# Bănuțiu Cristian Ionuț
 
 **Student în anul II, specializarea Informatică**
 
@@ -7,7 +7,7 @@ Universitatea Petrol-Gaze din Ploiești, Facultatea de Litere și Științe
 ## Date de contact
 
 * **E-mail:** [cristian@sl.spidermail.net](mailto:cristian@sl.spidermail.net)
-* **LinkedIn:** [linkedin.com/in/cristian-baniu](https://www.linkedin.com/in/cristian-baniu/)
+* **LinkedIn:** [linkedin.com/in/cristian-banutiu](https://www.linkedin.com/in/cristian-banutiu/)
 * **GitHub:** [github.com/cristifcp](https://github.com/cristifcp)
 
 ## Profil
